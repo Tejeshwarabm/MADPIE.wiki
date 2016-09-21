@@ -6,5 +6,6 @@
 
 - Completed setting up a github repo for this project.
 - Consulted the course instructor to get advise to start the project.
-- Downloaded ns-3-dev.
+- Successfully installed ns-3-dev on Ubuntu 16.04.
+- Synchronized the local repository with remote github repository.
 
