@@ -4,7 +4,7 @@
 
 ### Week 1 (September 15-21, 2016)
 
-- Completed setting up a github repo for this project.
+- Completed setting up a github repository for this project.
 - Consulted the course instructor to get advise to start the project.
 - Successfully installed ns-3-dev on Ubuntu 16.04.
 - Synchronized the local repository with remote github repository.
