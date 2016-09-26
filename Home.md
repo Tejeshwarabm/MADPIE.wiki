@@ -9,3 +9,6 @@
 - Successfully installed ns-3-dev on Ubuntu 16.04.
 - Synchronized the local repository with remote github repository.
 
+### Week 2 (September 22-28, 2016)
+
+- Studied how to compile and run programs on ns-3.
