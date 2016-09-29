@@ -12,3 +12,5 @@
 ### Week 2 (September 22-28, 2016)
 
 - Studied how to compile and run programs on ns-3.
+- Studied the working of MADPIE algorithm.
+- Submitted the pseudocode to course instructor.
