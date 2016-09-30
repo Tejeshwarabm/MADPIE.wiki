@@ -14,6 +14,6 @@
 - Studied how to compile and run programs on ns-3.
 - Studied the working of MADPIE algorithm.
 
-### Week 3 (September 29-05, 2016)
+### Week 3 (September 29- October 05, 2016)
 
 - Submitted the pseudocode to course instructor.
