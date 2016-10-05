@@ -17,3 +17,6 @@
 ### Week 3 (September 29- October 05, 2016)
 
 - Submitted the pseudocode to course instructor.
+- Modified the header file.
+- Modified the cc file.
+- Build completes successfully after making the modifications.
