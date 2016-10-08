@@ -20,3 +20,7 @@
 - Modified the header file.
 - Modified the cc file.
 - Build completes successfully after making the modifications.
+
+### Week 4(October 06-12, 2016)
+
+- Modified PIE example to support MADPIE. 
