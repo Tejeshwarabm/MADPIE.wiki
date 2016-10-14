@@ -24,3 +24,4 @@
 ### Week 4 (October 06-12, 2016)
 
 - Modified PIE example to support MADPIE. 
+- Submitted the parameter list to course instructor.
