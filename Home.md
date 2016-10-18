@@ -25,3 +25,9 @@
 
 - Modified PIE example to support MADPIE. 
 - Submitted the parameter list to course instructor.
+
+### Week 5 (October 13-19, 2016)
+
+- By experimentation found that the output of MADPIE remains same for HardDelay value from 0ms to 107ms.
+- By experimentation found that the performance of MADPIE can be improved when the value of epsilon in average  departure rate calculation is changed from 0.5 to 0.2.
+- Checked the performance of MADPIE for UDP traffic and found that the results are not that good as for TCP traffic.
