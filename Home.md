@@ -32,7 +32,7 @@
 - By experimentation found that the performance of MADPIE can be improved when the value of epsilon in average  departure rate calculation is changed from 0.5 to 0.2.
 - Checked the performance of MADPIE for UDP traffic and found that the results are not that good as for TCP traffic.
 
-### Week 6 (October 20-25, 2016)
+### Week 6 (October 20-26, 2016)
 
 - Created Test cases for MADPIE for the following scenarios
    - mix TCP & UDP
@@ -40,3 +40,6 @@
    - heavy TCP
    - bursty UDP (max burst = 0 ms)
    - bursty UDP (max burst = 100 ms)
+- Updated the pie.rst file.
+- Added CheckQueueDelay function in example for ploting queue-delay graphs.
+- Tried to add test case for MADPIE in pie-testcase-suite but the output we get is wrong.
