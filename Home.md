@@ -31,3 +31,12 @@
 - By experimentation found that the output of MADPIE remains same for HardDelay value from 0ms to 107ms.
 - By experimentation found that the performance of MADPIE can be improved when the value of epsilon in average  departure rate calculation is changed from 0.5 to 0.2.
 - Checked the performance of MADPIE for UDP traffic and found that the results are not that good as for TCP traffic.
+
+### Week 6 (October 20-25, 2016)
+
+- Created Test cases for MADPIE for the following scenarios
+   - mix TCP & UDP
+   - light TCP
+   - heavy TCP
+   - bursty UDP (max burst = 0 ms)
+   - bursty UDP (max burst = 100 ms)
