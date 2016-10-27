@@ -47,3 +47,8 @@
 ### Week 7 (October 27 - November2, 2016)
 
 - Test case for MADPIE added succesfully.
+- For the below test cases created plots and send for verification.
+   - Queue delay with mix TCP & UDP : 
+   - Queue delay for light TCP
+   - Queue delay for heavy TCP
+   - Burst control with short lived UDP traffic
