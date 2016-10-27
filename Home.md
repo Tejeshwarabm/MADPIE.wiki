@@ -46,4 +46,4 @@
 
 ### Week 7 (October 27 - November2, 2016)
 
--Test case for MADPIE added succesfully.
+- Test case for MADPIE added succesfully.
