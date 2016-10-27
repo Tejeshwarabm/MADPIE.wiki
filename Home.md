@@ -43,3 +43,7 @@
 - Updated the pie.rst file.
 - Added CheckQueueDelay function in example for ploting queue-delay graphs.
 - Tried to add test case for MADPIE in pie-testcase-suite but the output we get is wrong.
+
+### Week 7 (October 27 - November2, 2016)
+
+-Test case for MADPIE added succesfully.
