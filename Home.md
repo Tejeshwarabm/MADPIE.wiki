@@ -16,7 +16,7 @@
 
 ### Week 3 (September 29 - October 05, 2016)
 
-- Submitted the pseudocode to course instructor.
+- Submitted the pseudo-code to course instructor.
 - Modified the header file.
 - Modified the cc file.
 - Build completes successfully after making the modifications.
@@ -41,14 +41,28 @@
    - bursty UDP (max burst = 0 ms)
    - bursty UDP (max burst = 100 ms)
 - Updated the pie.rst file.
-- Added CheckQueueDelay function in example for ploting queue-delay graphs.
+- Added CheckQueueDelay function in example for plotting queue-delay graphs.
 - Tried to add test case for MADPIE in pie-testcase-suite but the output we get is wrong.
 
 ### Week 7 (October 27 - November3, 2016)
 
-- Test case for MADPIE added succesfully.
+- Test case for MADPIE added successfully.
 - For the below test cases created plots and send for verification.
    - Queue delay with mix TCP & UDP
    - Queue delay for light TCP
    - Queue delay for heavy TCP
    - Burst control with short lived UDP traffic
+- Successfully completed our project.
+
+## Summary
+
+Successfully completed the implementation of MADPIE in ns-3.
+
+### List of files modified:
+
+- src/traffic-control/model/pie-queue-disc.cc
+- src/traffic-control/model/pie-queue-disc.h
+- src/traffic-control/examples/wscript
+- src/traffic-control/examples/pie-example.cc
+- src/traffic-control/doc/pie.rst
+- src/test/ns3tc/pie-queue-disc-test-suite.cc
