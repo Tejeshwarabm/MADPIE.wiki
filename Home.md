@@ -44,7 +44,7 @@
 - Added CheckQueueDelay function in example for ploting queue-delay graphs.
 - Tried to add test case for MADPIE in pie-testcase-suite but the output we get is wrong.
 
-### Week 7 (October 27 - November2, 2016)
+### Week 7 (October 27 - November3, 2016)
 
 - Test case for MADPIE added succesfully.
 - For the below test cases created plots and send for verification.
